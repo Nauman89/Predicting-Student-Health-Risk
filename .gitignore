@@ -1,0 +1,15 @@
+# Competition data -- not redistributed per Kaggle's competition rules.
+# Download train.csv / test.csv directly from the competition page and
+# place them in the Data/ folder to run this notebook.
+Data/
+
+# Generated submission file -- not meaningful to version-control
+submission.csv
+
+# Python / Jupyter housekeeping
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
